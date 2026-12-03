@@ -1,7 +1,5 @@
 
 import { Invoice } from "./invoiceType";
-
-
 interface InvoiceRowProps {
     data: Invoice;
 }
